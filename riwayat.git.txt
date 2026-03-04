@@ -1,0 +1,6 @@
+*   4b87b95 merge: combine v1 into v2
+|\  
+| * 6d7fb98 feat(main): add version 1 comment
+* | 52423ef feat(main): add version 2 comment
+|/  
+* 62a107d inisiasi github
